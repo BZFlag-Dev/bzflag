@@ -6297,22 +6297,13 @@ void UPnP::setIGD()
     {
         switch (i)
         {
-#if (MINIUPNPC_API_VERSION >= 18)
-        case UPNP_PRIVATEIP_IGD:
-            std::cerr << "Found an IGD with a private WAN address: "
-                      << urls.controlURL
-                      << std::endl;
-            break;
-        case UPNP_DISCONNECTED_IGD:
-#else
         case 2:
-#endif
-            std::cerr << "Found a non connected IGD: "
+            std::cerr << "Found a non connected IGD"
                       << urls.controlURL
                       << std::endl;
             break;
         default:
-            std::cerr << "Not recognized as IGD: "
+            std::cerr << "Not recognized as IGD"
                       << urls.controlURL
                       << std::endl;
             break;
@@ -6332,7 +6323,7 @@ void UPnP::clearIGD()
 #ifdef HAVE_MINIUPNPC_MINIUPNPC_H
     FreeUPNPUrls(&urls);
 #endif
-    IGD_Found = false;
+    IGD_Found = true;
 }
 
 void UPnP::setLocalInterface()
