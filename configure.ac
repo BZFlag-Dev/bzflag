@@ -1031,6 +1031,7 @@ AC_CONFIG_FILES([
 	plugins/regFlag/Makefile
 	plugins/serverControl/Makefile
 	plugins/serverSidePlayerSample/Makefile
+	plugins/settings/Makefile
 	plugins/shockwaveDeath/Makefile
 	plugins/superUser/Makefile
 	plugins/teamflagreset/Makefile
