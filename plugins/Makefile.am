@@ -27,6 +27,7 @@ SUBDIRS = \
 	SAMPLE_PLUGIN \
 	serverControl \
 	serverSidePlayerSample \
+	settings \
 	shockwaveDeath \
 	superUser \
 	teamflagreset \
